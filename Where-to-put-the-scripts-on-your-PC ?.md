@@ -14,7 +14,7 @@ If the script doesn’t find the `wallpapers` directory at the same level, then 
 
 If for some reason you want the script to use a custom location, open a pwsh terminal and just run 
 ```
-& 'path\to\Set random Wallpaper.ps1' -SetPath
+& 'path\to\Set random Wallpaper.ps1' -SetWallpapersPath
 ```
 
 An assistant will help you to register your custom path in a user environment variable named `WallpapersPath`.
