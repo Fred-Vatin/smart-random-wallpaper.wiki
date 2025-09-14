@@ -1,8 +1,3 @@
-> [!TIP]
-> By default, `Set random Wallpaper.ps1` script search for a `wallpapers` folder at the same level.
-
----
-
 ## You can put them wherever you want.
 
 If you put `Set random Wallpaper.ps1` at the same level of your `wallpapers` directory, it will use that. This is the way to go if you moved your `wallpapers` directory from its default location.
