@@ -16,7 +16,7 @@ IF NOT, you will also need the `livelycu.exe` CLI tool from [here](https://githu
 
 ## PWSH
 
-The scripts won’t run on the default installed `Powershell 5`. Run it in modern pwsh terminal environment. If not installed use Uniget or Winget and search for ID: `Microsoft.PowerShell`.
+The scripts won’t run on the default installed `Powershell 5`. Run it in a modern pwsh terminal environment. If not installed, use Uniget or Winget and search for ID: `Microsoft.PowerShell`.
 
 # GETTING STARTED
 
