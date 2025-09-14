@@ -1,5 +1,3 @@
-# Download the scripts
-
 Open [DayNightChecker.ps1](https://github.com/Fred-Vatin/smart-random-wallpaper/blob/main/DayNightChecker.ps1) and [Set random Wallpaper.ps1](https://github.com/Fred-Vatin/smart-random-wallpaper/blob/main/Set%20random%20Wallpaper.ps1) in a new tab (middle-click on your mouse).
 
 ---
