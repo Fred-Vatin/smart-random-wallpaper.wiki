@@ -1,1 +1,1 @@
-Welcome to the smart-random-wallpaper wiki!
+# 1. [Add tags to your wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Add-tags-to-your-wallpapers)
