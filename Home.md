@@ -1,3 +1,27 @@
+# REQUIREMENTS
+
+For applications mentioned, I will also mention their package ID if available so you can use `winget` or (better) [UniGetUI](https://www.marticliment.com/unigetui/) to install them easily.
+
+## Lively Wallpapers
+
+If not already installed, I recommend the [github version](https://github.com/rocksdanister/lively) over the MS store one. Package ID: `rocksdanister.LivelyWallpaper`.
+
+Check if `Lively.exe` is installed in `%ProgramFiles%\Lively Wallpaper\Lively.exe`. The pwsh command:
+```
+(Test-Path -Path "$env:ProgramFiles\Lively Wallpaper\Lively.exe" -PathType Leaf)
+```
+must return `True`
+
+IF NOT, you will also need the `livelycu.exe` CLI tool from [here](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls) and add it to your user `Path`. To do so, I suggest you to move `livelycu.exe` to `%LocalAppData%\Microsoft\WindowsApps`
+
+## PWSH
+
+The scripts won’t run on the default installed `Powershell 5`. Run it in modern pwsh terminal environment. If not installed use Uniget or Winget and search for ID: `Microsoft.PowerShell`.
+
+# GETTING STARTED
+
 1. [Add tags to your wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Add-tags-to-your-wallpapers)
 2. Scripts settings
-   a. [Download the script](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
+   1. [Download the scripts](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
+   2. [Where to put them on you PC ?](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Where-to-put-the-scripts-on-your-PC%E2%80%AF%3F)
+
