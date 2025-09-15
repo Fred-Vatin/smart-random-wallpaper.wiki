@@ -1,3 +1,5 @@
+*Well, it is not really from everywhere but from every default terminal session*
+
 It is not very user friendly if you have to run the script using is full path every time like:
 ```pwsh
 & 'path\to\Set random Wallpaper.ps1' -All
