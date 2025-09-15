@@ -7,8 +7,8 @@ For applications mentioned, I will also mention their package ID if available so
 If not already installed, I recommend the [github version](https://github.com/rocksdanister/lively) over the MS store one. Package ID: `rocksdanister.LivelyWallpaper`.
 
 Check if `Lively.exe` is installed in `%ProgramFiles%\Lively Wallpaper\Lively.exe`. The pwsh command:
-```
-(Test-Path -Path "$env:ProgramFiles\Lively Wallpaper\Lively.exe" -PathType Leaf)
+```ps
+(Test-Path -Path "$env:ProgramFiles/Lively Wallpaper/Lively.exe" -PathType Leaf)
 ```
 must return `True`
 
