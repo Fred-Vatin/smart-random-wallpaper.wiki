@@ -1,4 +1,4 @@
-## [Requirements](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#requirements)
+## [REQUIREMENTS](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#requirements)
 - [Lively Wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#lively-wallpapers)
 - [PWSH](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#pwsh)
 ## 1. [Add tags to your wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Add-tags-to-your-wallpapers)
