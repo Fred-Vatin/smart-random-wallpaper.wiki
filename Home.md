@@ -18,6 +18,10 @@ IF NOT, you will also need the `livelycu.exe` CLI tool from [here](https://githu
 
 The scripts won’t run on the default installed `Powershell 5`. Run it in a modern pwsh terminal environment. If not installed, use Uniget or Winget and search for ID: `Microsoft.PowerShell`.
 
+## Rainmeter
+
+It is only required if you want to use the [rainmeter](https://www.rainmeter.net/) config of course. Package ID: `Rainmeter.Rainmeter`.
+
 # GETTING STARTED
 
 1. [Add tags to your wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Add-tags-to-your-wallpapers)
