@@ -24,4 +24,5 @@ The scripts won’t run on the default installed `Powershell 5`. Run it in a mod
 2. Scripts settings
    1. [Download the scripts](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
    2. [Where to put them on you PC ?](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Where-to-put-the-scripts-on-your-PC%E2%80%AF%3F)
+   3. [TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)
 
