@@ -7,5 +7,6 @@
 - [Download the scripts](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
 - [Where to put them on you PC ?](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Where-to-put-the-scripts-on-your-PC%E2%80%AF%3F)
 - [TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)
+- [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22)
 ## 3. Running scripts
 - [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
