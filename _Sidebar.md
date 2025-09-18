@@ -4,10 +4,15 @@
 - [Rainmeter](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#rainmeter)
 ## 1. [Add tags to your wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Add-tags-to-your-wallpapers)
 ## 2. [Download the scripts and rainmeter skin](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
-## 3. Scripts settings
+## 3. Powershell Scripts
+### Settings
 - [Where to put them on you PC ?](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Where-to-put-the-scripts-on-your-PC%E2%80%AF%3F)
 - [TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)
 - [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22)
-## 4. Running scripts
+### Running scripts
 - [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
 - [Run "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-"DayNightChecker.ps1%22)
+## 4. Rainmeter Skin
+- Install
+- Configuration
+- Presentation
