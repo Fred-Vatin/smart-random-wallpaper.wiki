@@ -34,4 +34,5 @@ It is only required if you want to use the [rainmeter](https://www.rainmeter.net
    4. [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22)
 3. Running scripts
    1. [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
+   2. [Run "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-"DayNightChecker.ps1%22)
 
