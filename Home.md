@@ -1,4 +1,4 @@
-# REQUIREMENTS
+# PREREQUISITES 
 
 For applications mentioned, I will also mention their package ID if available so you can use `winget` or (better) [UniGetUI](https://www.marticliment.com/unigetui/) to install them easily.
 
