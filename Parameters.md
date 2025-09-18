@@ -1,6 +1,6 @@
 # These are the parameters for `Set random Wallpaper.ps1`
 
-First of all, when you have fallowed the previous step, open a pwsh 7 session in your terminal and run:
+First of all, when you have fallowed the previous steps, open a pwsh 7 session in your terminal and run:
 
 ```pwsh
 sw
@@ -74,3 +74,7 @@ If not found it tries to use the default path: `$env:LOCALAPPDATA/Lively Wallpap
 ### `-ForgetWallpapersPath`
 Use this parameter to delete the `WallpapersPath` environment variable. Then this script will use the `wallpapers` directory in the same path as this script  
 Or `$env:LOCALAPPDATA/Lively Wallpaper/Library/wallpapers` if not found.
+
+---
+
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-%22DayNightChecker.ps1%22)
