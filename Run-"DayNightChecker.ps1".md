@@ -23,3 +23,7 @@ Result : night
 ```
 
 Check [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22) to set the script for your region.
+
+---
+
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-%E2%80%90-install-skin-and-set#install)
