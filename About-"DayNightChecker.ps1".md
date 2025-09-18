@@ -21,3 +21,10 @@ Sunrise : 7.00
 Sunset : 19.00
 Result : night
 ```
+
+> [!CAUTION]
+> Don’t edit the output or you could break the rainmeter skin that parses the result.
+
+---
+
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters)
