@@ -18,3 +18,7 @@ The first thing to do is adding tags to your lively wallpapers.
 ---
 
 <img width="410" height="630" alt="image" src="https://github.com/user-attachments/assets/1621001f-1aa1-4426-a353-cf0505c0c43c" />
+
+---
+
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
