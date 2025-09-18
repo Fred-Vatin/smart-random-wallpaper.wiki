@@ -10,3 +10,4 @@
 - [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22)
 ## 3. Running scripts
 - [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
+- [Run "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-"DayNightChecker.ps1%22)
