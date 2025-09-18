@@ -41,6 +41,8 @@ Create or update the wallpapers list and save it to `$ListPath`.
 This function is automatically called if the list is not found when using other parameters below.  
 Use it to force an update of the list.
 
+### `-Restart`
+Restart Lively. Do it when wallpaper is unresponsive, buggy or crashes.
 ---
 
 Here are the parameters to set a random wallpaper using tags. You can use both `-IncludeTags` and `-ExcludeTags` at the same time. But `-IncludeTags` must come first.
