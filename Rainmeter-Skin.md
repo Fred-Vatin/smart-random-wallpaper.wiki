@@ -21,4 +21,6 @@ Hover over each icon with the mouse to show a tooltip that displays the current 
 > [!NOTE]
 > As of now, even when you force a wallpaper clicking an icon, 60 minutes later (by default) another new random wallpaper will be set according to day/night period.
 
+---
 
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-skin-commands)
