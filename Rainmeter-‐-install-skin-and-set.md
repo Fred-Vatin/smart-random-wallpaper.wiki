@@ -18,7 +18,7 @@ If not already loaded after the installation, load the skin.
 
 Right click on it to display the context menu and select `Skin option`.
 
-<img width="464" height="311" alt="image" src="https://github.com/user-attachments/assets/084aae6b-fb83-4fb8-83c4-4158efbf6ba4" />
+<img width="539" height="309" alt="image" src="https://github.com/user-attachments/assets/8f151dba-8421-4476-9775-4b0042d4daa0" />
 
 <img width="571" height="157" alt="image" src="https://github.com/user-attachments/assets/2973c89b-915e-44ac-be50-6760ec6da125" />
 
