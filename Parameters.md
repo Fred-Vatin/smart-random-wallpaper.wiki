@@ -14,7 +14,7 @@ Set-Location "path/to/script/folder"
 
 and run:
 ```pwsh
-& "Set random Wallpaper.ps1"
+& '.\Set random Wallpaper.ps1'
 ```
 
 This command will display the documentation in the console and path values used by this script.
