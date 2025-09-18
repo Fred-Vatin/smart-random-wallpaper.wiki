@@ -37,6 +37,6 @@ It is only required if you want to use the [rainmeter](https://www.rainmeter.net
       - [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
       - [Run "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-"DayNightChecker.ps1%22)
 4. Rainmeter Skin
-   - Install
-   - Configuration
-   - Presentation
+   - [Install](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-%E2%80%90-install-skin-and-set#install)
+   - [Configuration](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-%E2%80%90-install-skin-and-set#configure)
+   - [Presentation](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-Skin)
