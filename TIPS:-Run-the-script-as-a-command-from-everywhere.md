@@ -40,3 +40,6 @@ Open a new pwsh tab or run `. $Profile` in the current tab to reload the profile
 
 Now you can use `sw` alias in any pwsh session instead of `& 'path\to\Set random Wallpaper.ps1'`
 
+---
+
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-%22DayNightChecker.ps1%22)
