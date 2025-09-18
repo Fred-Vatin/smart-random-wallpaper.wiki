@@ -1,4 +1,4 @@
-## [REQUIREMENTS](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#requirements)
+## [PREREQUISITES](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#PREREQUISITES)
 - [Lively Wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#lively-wallpapers)
 - [PWSH](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#pwsh)
 - [Rainmeter](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki#rainmeter)
