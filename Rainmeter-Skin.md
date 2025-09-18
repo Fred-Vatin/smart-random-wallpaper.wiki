@@ -1,3 +1,8 @@
+> [!NOTE]
+> Every 60 minutes (by default) another new random wallpaper will be set according to day/night period.
+
+---
+
 Hover over each icon with the mouse to show a tooltip that displays the current wallpaper, its tags and various information.
 
 ## Presentation
