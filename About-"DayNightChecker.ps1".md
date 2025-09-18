@@ -22,6 +22,8 @@ Sunset : 19.00
 Result : night
 ```
 
+---
+
 > [!CAUTION]
 > Don’t edit the output or you could break the rainmeter skin that parses the result.
 
