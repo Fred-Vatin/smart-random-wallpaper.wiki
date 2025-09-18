@@ -28,11 +28,15 @@ It is only required if you want to use the [rainmeter](https://www.rainmeter.net
 
 1. [Add tags to your wallpapers](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Add-tags-to-your-wallpapers)
 2. [Download the scripts](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Download-the-scripts)
-3. Scripts settings
-   1. [Where to put them on you PC ?](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Where-to-put-the-scripts-on-your-PC%E2%80%AF%3F)
-   2. [TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)
-   3. [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22)
-4. Running scripts
-   1. [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
-   2. [Run "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-"DayNightChecker.ps1%22)
-
+3. Powershell Scripts
+   - Settings
+      - [Where to put them on you PC ?](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Where-to-put-the-scripts-on-your-PC%E2%80%AF%3F)
+      - [TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)
+      - [About "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-"DayNightChecker.ps1%22)
+   - Running scripts
+      - [Parameters](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Parameters) for `Set random Wallpaper.ps1`
+      - [Run "DayNightChecker.ps1"](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Run-"DayNightChecker.ps1%22)
+4. Rainmeter Skin
+   - Install
+   - Configuration
+   - Presentation
