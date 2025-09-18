@@ -16,4 +16,4 @@
 - [Install](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-%E2%80%90-install-skin-and-set#install)
 - [Configuration](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-%E2%80%90-install-skin-and-set#configure)
 - [Presentation](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-Skin)
-- [Rainmeter skin commands](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-skin-commands)
+- [Skin commands](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/Rainmeter-skin-commands)
