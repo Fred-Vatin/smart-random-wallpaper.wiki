@@ -1,5 +1,5 @@
 > [!NOTE]
-> Every 60 minutes (by default) another new random wallpaper will be set according to day/night period.
+> Every 60 minutes (by default) a new random wallpaper is set according to detected day/night period.
 
 ---
 
