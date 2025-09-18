@@ -16,3 +16,6 @@ If you need to revert to default behavior, run
 & 'path\to\Set random Wallpaper.ps1' -ForgetWallpapersPath
 ```
 
+---
+
+[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)
