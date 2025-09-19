@@ -20,6 +20,8 @@ The scripts won’t run on the default installed `Powershell 5`. Run it in a mod
 
 <img width="1210" height="667" alt="image" src="https://github.com/user-attachments/assets/4a2e63a6-57a4-46ab-bf93-7d02d5c40517" />
 
+Install the **winget** version. Be sure to select the one whose ID is `Microsoft.Powershell` and version > 7.
+
 ## Rainmeter
 
 It is only required if you want to use the [rainmeter](https://www.rainmeter.net/) config of course. Package ID: `Rainmeter.Rainmeter`.
