@@ -18,7 +18,7 @@ IF NOT, you will also need the `livelycu.exe` CLI tool from [here](https://githu
 
 The scripts won’t run on the default installed `Powershell 5`. Run it in a modern pwsh terminal environment. If not installed, use Uniget or Winget and search for ID: `Microsoft.PowerShell`.
 
-<img width="909" height="477" alt="image" src="https://github.com/user-attachments/assets/72c08e3b-51a2-442b-86f5-8ed3708d4ec3" />
+<img width="1210" height="667" alt="image" src="https://github.com/user-attachments/assets/4a2e63a6-57a4-46ab-bf93-7d02d5c40517" />
 
 ## Rainmeter
 
