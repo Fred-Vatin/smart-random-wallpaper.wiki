@@ -26,7 +26,7 @@ else run
 ```
 notepad $Profile
 ```
-or use any editor you want to edit your pwsh profile.
+or use any editor you want to edit your pwsh profile with.
 
 Now your profile should be open in an editor. Add this line and save the file.
 ```pwsh
