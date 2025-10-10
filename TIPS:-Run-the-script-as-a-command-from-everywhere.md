@@ -13,7 +13,7 @@ Here is the way to do it.
 
 Open the Windows Terminal and set your powershell 7 profile as default.
 
-<img width="1232" height="871" alt="image" src="https://github.com/user-attachments/assets/19530bae-c0e0-41e8-91bf-809d3e2d6bd1" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/19530bae-c0e0-41e8-91bf-809d3e2d6bd1" />
 
 Open a new powershell 7 tab.
 
