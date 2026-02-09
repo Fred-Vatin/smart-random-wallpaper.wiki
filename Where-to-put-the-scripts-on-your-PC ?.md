@@ -2,7 +2,7 @@
 
 If you put `Set random Wallpaper.ps1` at the same level of your `wallpapers` directory, it will use that. This is the way to go if you moved your `wallpapers` directory from its default location.
 
-If the script doesn’t find the `wallpapers` directory at the same level, then it will search for its default location which is `%LocalAppData%\Lively Wallpaper\Library\wallpapers`
+If the script doesn’t find the `wallpapers` directory at the same level, then it will search for its default location which is `%LocalAppData%\Lively Wallpaper\Library\`
 
 If for some reason you want the script to use a custom location, open a pwsh terminal and just run 
 ```pwsh
