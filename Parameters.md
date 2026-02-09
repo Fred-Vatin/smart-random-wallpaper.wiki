@@ -75,7 +75,7 @@ Use this parameter to run an assistant to help you to define the custom lively w
 If not found it tries to use the default path: `$env:LOCALAPPDATA/Lively Wallpaper/Library`.  
 
 ### `-ForgetWallpapersPath`
-Use this parameter to delete the `WallpapersPath` environment variable. Then this script will use the `wallpapers` directory in the same path as this script  
+Use this parameter to delete the `WallpapersPath` environment variable. Then this script will use its working directory.
 Or `$env:LOCALAPPDATA/Lively Wallpaper/Library/wallpapers` if not found.
 
 ---
