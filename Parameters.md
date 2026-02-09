@@ -70,8 +70,8 @@ No wallpaper is set when using this parameter.
 No wallpaper is set when using these parameters.
 
 ### `-SetWallpapersPath`
-Use this parameter to run an assistant to help you to define the custom lively wallpapers path to use. It will be saved in the environment variable named `WallpapersPath`. By default, this script use the `wallpapers` directory in the same path as this script.  
-If not found it tries to use the default path: `$env:LOCALAPPDATA/Lively Wallpaper/Library/wallpapers`.  
+Use this parameter to run an assistant to help you to define the custom lively wallpapers path to use. It will be saved in the environment variable named `WallpapersPath`. By default, this script use the working directory (the same path as this script). The path expects some sub-directories: `wallpapers` and `SaveData\wptmp`.
+If not found it tries to use the default path: `$env:LOCALAPPDATA/Lively Wallpaper/Library`.  
 
 ### `-ForgetWallpapersPath`
 Use this parameter to delete the `WallpapersPath` environment variable. Then this script will use the `wallpapers` directory in the same path as this script  
