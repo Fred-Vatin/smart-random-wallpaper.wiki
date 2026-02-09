@@ -43,6 +43,7 @@ Use it to force an update of the list.
 
 ### `-Restart`
 Restart Lively. Do it when wallpaper is unresponsive, buggy or crashes.
+
 ---
 
 Here are the parameters to set a random wallpaper using tags. You can use both `-IncludeTags` and `-ExcludeTags` at the same time. But `-IncludeTags` must come first.
